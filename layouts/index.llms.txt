@@ -1,0 +1,12 @@
+# {{ site.Title }}
+
+> {{ site.Params.profileMode.subtitle }}
+
+## Posts
+
+{{ range where site.RegularPages "Section" "posts" -}}
+- [{{ .Title }}]({{ .Permalink }}){{ with .Description }}: {{ . }}{{ end }}
+{{ end }}
+## Optional
+
+- [About]({{ "about/" | absURL }})
