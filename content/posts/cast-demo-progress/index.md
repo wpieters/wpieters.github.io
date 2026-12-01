@@ -4,7 +4,7 @@ date: 2026-09-04
 description: "The full ticket lifecycle now runs end to end. PM, dev, reviewer and cleanup agents, one ticket, one demo script. Here's what worked, what I reversed, and the eleven bugs a fresh laptop found."
 tags: ["ai", "agents", "cast", "claude-code", "devlog", "software-development"]
 categories: ["tech"]
-canonicalURL: "https://wynandpieters.dev/posts/cast-demo-progress"
+canonicalURL: "https://wynandpieters.dev/posts/cast-demo-progress/"
 cover:
   image: "posts/cast-demo-progress/images/banner.png"
   alt: "C.A.S.T full lifecycle demo"

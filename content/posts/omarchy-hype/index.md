@@ -4,7 +4,7 @@ date: 2026-10-01
 description: "I kinda get it now..."
 tags: ["linkedin", "ai", "linux", "setup", "tools", "opinion"]
 categories: ["tech"]
-canonicalURL: "https://lnkd.in/p/dnK8uM85"
+originalURL: "https://lnkd.in/p/dnK8uM85"
 cover:
     image: "posts/omarchy-hype/images/banner.png"
     alt: "Cover image for Omarchy Hype"

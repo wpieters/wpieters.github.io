@@ -4,7 +4,7 @@ date: 2026-05-28
 description: "The first end-to-end integration test passed. Here's what worked, what broke, and what I learned."
 tags: ["ai", "agents", "cast", "claude-code", "devlog", "software-development"]
 categories: ["tech"]
-canonicalURL: "https://wynandpieters.dev/posts/cast-first-blood"
+canonicalURL: "https://wynandpieters.dev/posts/cast-first-blood/"
 cover:
   image: "posts/cast-first-blood/images/banner.png"
   alt: "C.A.S.T first integration test"

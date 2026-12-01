@@ -4,7 +4,7 @@ date: 2026-04-28
 description: "Red pill, blue is a choice right? So why do people make it sound so terrible?"
 tags: ["linkedin", "ai", "agents", "future-of-tech", "opinion"]
 categories: ["tech"]
-canonicalURL: "https://www.linkedin.com/posts/wynand-pieters_softwaredevelopment-ai-developerlife-share-7454782519205502976-8djE"
+originalURL: "https://www.linkedin.com/posts/wynand-pieters_softwaredevelopment-ai-developerlife-share-7454782519205502976-8djE"
 cover:
     image: "posts/being-ai-pilled-sounds-terrible/images/banner.png"
     alt: "Cover image for Being AI Pilled Sounds Terrible"

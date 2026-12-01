@@ -4,7 +4,7 @@ date: 2025-08-05
 description: "Or rather, the lack thereof"
 tags: ["standards", "ai", "hiring", "tech-industry", "ethics", "future-of-tech", "opinion"]
 categories: ["tech"]
-canonicalURL: "https://wynandpieters.dev/posts/standards"
+canonicalURL: "https://wynandpieters.dev/posts/standards/"
 cover:
     image: "posts/standards/images/banner.jpg"
     alt: "Cover image for Standards"

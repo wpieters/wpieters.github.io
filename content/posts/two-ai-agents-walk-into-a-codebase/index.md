@@ -4,7 +4,7 @@ date: 2026-03-10
 description: "They don't talk to each other"
 tags: ["linkedin", "ai", "agents", "cast", "claude-code"]
 categories: ["tech"]
-canonicalURL: "https://www.linkedin.com/posts/wynand-pieters_two-ai-agents-walk-into-a-codebase-they-activity-7437045079204167680-I5Nj"
+originalURL: "https://www.linkedin.com/posts/wynand-pieters_two-ai-agents-walk-into-a-codebase-they-activity-7437045079204167680-I5Nj"
 cover:
     image: "posts/two-ai-agents-walk-into-a-codebase/images/banner.png"
     alt: "Cover image for Two AI Agents Walk Into a Codebase"

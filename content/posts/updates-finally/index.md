@@ -4,7 +4,7 @@ date: 2025-04-22
 description: "Alpha bugfixes and improvements announcement for So This Is How I DIE with builds for Windows, MacOS, and Android"
 tags: ["itch-io", "so-this-is-how-i-die", "gamedev", "devlog", "release"]
 categories: ["game-dev"]
-canonicalURL: "https://duhblinnza.itch.io/so-this-is-how-i-die/devlog/929537/updates-finally-"
+originalURL: "https://duhblinnza.itch.io/so-this-is-how-i-die/devlog/929537/updates-finally-"
 ---
 
 Here it is folks, a new release with a few features and bugfixes 🎉

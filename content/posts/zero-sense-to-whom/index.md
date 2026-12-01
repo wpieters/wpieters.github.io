@@ -4,7 +4,7 @@ date: 2026-10-01
 description: "What happened to context, and why do we assume one person’s opinion is someone else’s truth?"
 tags: ["substack", "ai", "agents", "setup", "tech-inclusion", "opinion"]
 categories: ["tech"]
-canonicalURL: "https://wynandpieters.substack.com/p/zero-sense-to-whom"
+originalURL: "https://wynandpieters.substack.com/p/zero-sense-to-whom"
 cover:
     image: "posts/zero-sense-to-whom/images/banner.png"
     alt: "Cover image for Zero Sense to Whom"

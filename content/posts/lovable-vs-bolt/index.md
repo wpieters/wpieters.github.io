@@ -4,7 +4,7 @@ date: 2025-08-05
 description: "My experience testing two popular 'vibe coding' platforms with the same app idea"
 tags: ["linkedin", "ai", "vibe-coding", "lowcode", "tools"]
 categories: ["tech"]
-canonicalURL: "https://www.linkedin.com/posts/wynand-pieters_aitools-nocode-lowcode-activity-7358426185355120641-Tjza"
+originalURL: "https://www.linkedin.com/posts/wynand-pieters_aitools-nocode-lowcode-activity-7358426185355120641-Tjza"
 cover:
     image: "posts/lovable-vs-bolt/images/banner.png"
     alt: "Cover image for Lovable vs Bolt.new comparison"

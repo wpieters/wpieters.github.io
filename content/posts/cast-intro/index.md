@@ -4,7 +4,7 @@ date: 2026-04-09
 description: "The follow-up to 'Two AI Agents Walk Into a Codebase' I promised you"
 tags: ["ai", "agents", "cast", "claude-code", "future-of-tech", "software-development"]
 categories: ["tech"]
-canonicalURL: "https://wynandpieters.dev/posts/cast-intro"
+canonicalURL: "https://wynandpieters.dev/posts/cast-intro/"
 cover:
     image: "posts/cast-intro/images/banner.png"
     alt: "Cover image for C.A.S.T."

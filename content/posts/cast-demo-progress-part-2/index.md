@@ -4,7 +4,7 @@ date: 2026-11-08
 description: "How CAST handled it's first multi-repo challenge and gave me a mini-heartattack."
 tags: ["ai", "agents", "cast", "claude-code", "antigravity", "codex", "devlog", "software-development"]
 categories: ["tech"]
-canonicalURL: "https://wynandpieters.dev/posts/cast-demo-progress-part-2"
+canonicalURL: "https://wynandpieters.dev/posts/cast-demo-progress-part-2/"
 cover:
   image: "posts/cast-demo-progress-part-2/images/banner.png"
   alt: "C.A.S.T full multi-repo demo"

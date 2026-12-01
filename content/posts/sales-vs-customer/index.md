@@ -4,7 +4,7 @@ date: 2025-09-21
 description: "Trust the user reviews"
 tags: ["linkedin", "ai", "social-media", "tech-industry", "opinion"]
 categories: ["tech"]
-canonicalURL: "https://www.linkedin.com/posts/wynand-pieters_dont-trust-the-salesperson-trust-the-user-activity-7377598815085879296-L5MF"
+originalURL: "https://www.linkedin.com/posts/wynand-pieters_dont-trust-the-salesperson-trust-the-user-activity-7377598815085879296-L5MF"
 cover:
     image: "posts/sales-vs-customer/images/banner.jpg"
     alt: "Cover image for Don't trust the salesperson"

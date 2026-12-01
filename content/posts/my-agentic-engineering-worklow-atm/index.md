@@ -4,7 +4,7 @@ date: 2026-06-21
 description: "A look at what tools I use and how I use them to be more productive as an engineer"
 tags: ["ai", "agents", "claude-code", "jetbrains", "tools", "productivity", "tips"]
 categories: ["tech"]
-canonicalURL: "https://wynandpieters.dev/posts/my-agentic-engineering-worklow-atm"
+canonicalURL: "https://wynandpieters.dev/posts/my-agentic-engineering-worklow-atm/"
 cover:
     image: "posts/my-agentic-engineering-worklow-atm/images/banner.png"
     alt: "Cover image for My Agentic Engineering Workflow"

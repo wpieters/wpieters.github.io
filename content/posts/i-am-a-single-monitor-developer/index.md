@@ -4,7 +4,7 @@ date: 2023-11-23
 description: "A reflection on monitor setup preferences and how they evolve with different development roles and project complexities"
 tags: ["dev-to", "productivity", "setup", "hardware", "opinion", "discuss"]
 categories: ["tech"]
-canonicalURL: "https://dev.to/wynandpieters/i-am-a-single-monitor-developer-but-i-am-very-particular-about-that-monitor-1ggg"
+originalURL: "https://dev.to/wynandpieters/i-am-a-single-monitor-developer-but-i-am-very-particular-about-that-monitor-1ggg"
 cover:
     image: "posts/i-am-a-single-monitor-developer/images/banner.png"
     alt: "Cover image for I am a Single Monitor Developer"

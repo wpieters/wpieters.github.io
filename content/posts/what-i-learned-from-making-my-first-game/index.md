@@ -4,7 +4,7 @@ date: 2024-02-05
 description: "A reflection on the lessons learned from game development and how they differ from traditional software development"
 tags: ["dev-to", "gamedev", "unity", "learning", "indie"]
 categories: ["tech", "game-dev"]
-canonicalURL: "https://dev.to/wynandpieters/what-i-learned-from-making-my-first-game-and-how-my-approach-changed-for-the-second-one-3dea"
+originalURL: "https://dev.to/wynandpieters/what-i-learned-from-making-my-first-game-and-how-my-approach-changed-for-the-second-one-3dea"
 cover:
     image: "posts/what-i-learned-from-making-my-first-game/images/banner.png"
     alt: "Cover image for What I learned from making my first game"

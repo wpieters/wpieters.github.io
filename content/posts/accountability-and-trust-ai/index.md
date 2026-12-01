@@ -4,7 +4,7 @@ date: 2026-04-21
 description: "My thoughts on where the line lives"
 tags: ["linkedin", "ai", "agents", "cast", "ethics", "leadership", "opinion"]
 categories: ["tech"]
-canonicalURL: "https://www.linkedin.com/posts/wynand-pieters_ai-aiagents-leadership-activity-7452258886163738624-mTQN"
+originalURL: "https://www.linkedin.com/posts/wynand-pieters_ai-aiagents-leadership-activity-7452258886163738624-mTQN"
 cover:
     image: "posts/accountability-and-trust-ai/images/banner.jpg"
     alt: "Cover image for Accountability and Trust in AI"

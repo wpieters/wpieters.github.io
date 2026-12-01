@@ -4,7 +4,7 @@ date: 2025-01-21
 description: "A skeptical take on the recurring claims that AI will replace software developers"
 tags: ["linkedin", "ai", "career", "future-of-work", "tech-industry", "opinion"]
 categories: ["tech"]
-canonicalURL: "https://www.linkedin.com/posts/wynand-pieters_softwaredevelopment-ai-techindustry-activity-7285624292912828416-FR4K"
+originalURL: "https://www.linkedin.com/posts/wynand-pieters_softwaredevelopment-ai-techindustry-activity-7285624292912828416-FR4K"
 cover:
     image: "posts/ai-is-coming-for-our-jobs-again-still-no/images/banner.png"
     alt: "Cover image for AI is coming for our jobs"

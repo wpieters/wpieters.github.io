@@ -4,7 +4,7 @@ date: 2026-04-15
 description: "Token savings are not what you think they are..."
 tags: ["linkedin", "ai", "claude-code", "tools", "opinion"]
 categories: ["tech"]
-canonicalURL: "https://www.linkedin.com/posts/wynand-pieters_ai-claudecode-tokenoptimization-activity-7449705482128257024-1jYd"
+originalURL: "https://www.linkedin.com/posts/wynand-pieters_ai-claudecode-tokenoptimization-activity-7449705482128257024-1jYd"
 cover:
     image: "posts/token-saving-bait-and-switch/images/banner.jpg"
     alt: "Cover image for Token Saving Bait and Switch"

@@ -4,7 +4,7 @@ date: 2022-11-25
 description: "Tips and lessons learned about making learning a consistent and effective habit"
 tags: ["dev-to", "learning", "productivity", "career", "self-improvement", "tips"]
 categories: ["tech"]
-canonicalURL: "https://dev.to/wynandpieters/how-i-approach-intentional-learning-1g9o"
+originalURL: "https://dev.to/wynandpieters/how-i-approach-intentional-learning-1g9o"
 ---
 
 A while back I posted [my first blog post](/posts/biggest-impacts-on-my-career/), and the key take-away it seems people had from that was that "intentional learning" is key growing in your career and profession.

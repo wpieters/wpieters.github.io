@@ -4,7 +4,7 @@ date: 2026-02-11
 description: "A rant about the state of software development and the lack of standards"
 tags: ["standards", "ai", "ethics", "future-of-tech", "opinion"]
 categories: ["tech"]
-canonicalURL: "https://wynandpieters.com/posts/standards-part-2"
+canonicalURL: "https://wynandpieters.dev/posts/standards-part-2/"
 cover:
     image: "posts/standards-part-2/images/banner.png"
     alt: "Cover image for Standards, Part 2"

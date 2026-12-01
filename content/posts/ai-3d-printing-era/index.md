@@ -4,7 +4,7 @@ date: 2026-10-20
 description: "Sometimes you just need that random unique app that only works for you. And that's okay."
 tags: ["linkedin", "ai", "future-of-tech", "tech-industry", "opinion"]
 categories: ["tech"]
-canonicalURL: "https://www.linkedin.com/posts/wynand-pieters_ai-softwaredevelopment-3dprinting-share-7518203596237119488-KF_m/"
+originalURL: "https://www.linkedin.com/posts/wynand-pieters_ai-softwaredevelopment-3dprinting-share-7518203596237119488-KF_m/"
 cover:
     image: "posts/ai-3d-printing-era/images/banner.png"
     alt: "Cover image for AI is ushering us into the 3D printing era of software"

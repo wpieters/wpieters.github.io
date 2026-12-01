@@ -1,4 +1,5 @@
-baseURL = 'https://wpieters.github.io/'
+baseURL = 'https://wynandpieters.dev/'
+enableRobotsTXT = true
 languageCode = 'en-us'
 title = 'Wynand Pieters'
 theme = 'PaperMod'
@@ -12,8 +13,10 @@ weight = 50
 [params]
   env = "production"
   title = "Wynand Pieters"
-  description = "Personal blog"
-  keywords = ["blog", "personal"]
+  description = "Wynand Pieters writes about software engineering, AI coding agents, DevOps, architecture and indie game development."
+  keywords = ["software engineering", "AI coding agents", "agentic engineering", "DevOps", "software architecture", "indie game development"]
+  author = "Wynand Pieters"
+  images = ["og-image.png"]
   defaultTheme = "auto"
   ShowReadingTime = true
   ShowShareButtons = true
@@ -42,10 +45,6 @@ weight = 50
   imageWidth = 160
   imageHeight = 160
   imageLink = "https://github.com/wpieters"
-
-[params.author]
-  name = "Wynand Pieters"
-  email = "me@wynandpieters.dev"
 
 [[params.socialIcons]]
   name = "github"

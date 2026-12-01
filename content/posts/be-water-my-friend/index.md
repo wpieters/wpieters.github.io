@@ -4,7 +4,7 @@ date: 2024-06-10
 description: "Applying Bruce Lee's philosophy to software development and career growth"
 tags: ["dev-to", "career", "philosophy", "self-improvement"]
 categories: ["tech"]
-canonicalURL: "https://dev.to/wynandpieters/be-water-my-friend-my-tao-of-software-development-5jn"
+originalURL: "https://dev.to/wynandpieters/be-water-my-friend-my-tao-of-software-development-5jn"
 cover:
     image: "posts/be-water-my-friend/images/banner.png"
     alt: "Cover image for Be water, my friend"

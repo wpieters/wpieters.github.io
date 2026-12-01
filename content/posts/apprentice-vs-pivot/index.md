@@ -4,7 +4,7 @@ date: 2026-01-27
 description: "My thoughts on apprenticeship vs pivoting in the current tech landscape"
 tags: ["linkedin", "ai", "career", "fundamentals", "future-of-work", "opinion"]
 categories: ["tech"]
-canonicalURL: "https://www.linkedin.com/posts/wynand-pieters_ive-said-it-before-and-ill-keep-saying-activity-7421773752805285888-LyOr"
+originalURL: "https://www.linkedin.com/posts/wynand-pieters_ive-said-it-before-and-ill-keep-saying-activity-7421773752805285888-LyOr"
 cover:
     image: "posts/apprentice-vs-pivot/images/banner.jpeg"
     alt: "Cover image for Apprentice vs Pivot"

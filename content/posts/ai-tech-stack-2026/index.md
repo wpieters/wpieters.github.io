@@ -4,7 +4,7 @@ date: 2026-05-26
 description: "A look at what makes me more productive six months into 2026"
 tags: ["dev-to", "ai", "agents", "claude-code", "tools", "productivity", "setup"]
 categories: ["tech", "personal"]
-canonicalURL: "https://dev.to/wynandpieters/tools-im-using-in-2026-and-what-ive-stopped-using-from-2025-4fi8"
+originalURL: "https://dev.to/wynandpieters/tools-im-using-in-2026-and-what-ive-stopped-using-from-2025-4fi8"
 cover:
     image: "posts/ai-tech-stack-2026/images/banner.png"
     alt: "Cover image for Tools I'm Using in 2026 (not that anyone asked)"

@@ -4,7 +4,7 @@ date: 2025-08-08
 description: "My experience testing three popular 'vibe coding' platforms with the same app idea"
 tags: ["dev-to", "ai", "vibe-coding", "claude-code", "jetbrains", "tools"]
 categories: ["tech"]
-canonicalURL: "https://dev.to/wynandpieters/claude-code-vs-warpdev-vs-jetbrains-junie-5484"
+originalURL: "https://dev.to/wynandpieters/claude-code-vs-warpdev-vs-jetbrains-junie-5484"
 cover:
     image: "posts/claude-code-vs-warp-dev-vs-junie/images/banner.png"
     alt: "Cover image for Claude Code vs Warp.dev vs Junie comparison"

@@ -4,7 +4,7 @@ date: 2026-02-15
 description: "My thoughts on prompting humans vs LLMs"
 tags: ["linkedin", "ai", "llm", "soft-skills", "opinion"]
 categories: ["tech"]
-canonicalURL: "https://www.linkedin.com/posts/wynand-pieters_communication-ai-workplaceculture-activity-7426943783025610754-gsW7"
+originalURL: "https://www.linkedin.com/posts/wynand-pieters_communication-ai-workplaceculture-activity-7426943783025610754-gsW7"
 cover:
     image: "posts/prompting-humans-vs-llms/images/banner.png"
     alt: "Cover image for We spend more time learning how to prompt LLMs than we do communicating with other humans"
