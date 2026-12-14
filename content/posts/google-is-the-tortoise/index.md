@@ -40,7 +40,7 @@ I'm not a fanboy here. Bard was a train wreck, and I still feel like my Workspac
 
 Slow and steady is a stretch for a company that size. Deep pockets, owning the whole stack, and being too stubborn to stay dead? That I can believe.
 
-And we're already starting to see more and more benchmarking reports like this one from Fly.io. Times are changing.
+And we're already starting to see more and more benchmarking reports like this one from Fly.io (screenshot from December 2026). Times are changing.
 
 ![Fly.io LLM Leaderboard showing Gemini 4 Neon and Argon above GPT 6.2 Astra and Sol, right under Sonnet 5.5](images/flyioleaderboard.jpg)
 
